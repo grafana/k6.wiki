@@ -65,29 +65,29 @@ The pieces of this puzzle are:
 
   Metrics describe a series of samples in terms of:
 
-  1. How should it be processed?
+  **How should it be processed?**
 
-    * **Counter** - Counts something, the value is the sum of all samples.
+  * **Counter** - Counts something, the value is the sum of all samples.
 
-	  Example: `http_reqs` - the number of requests that have been executed.
+    Example: `http_reqs` - the number of requests that have been executed.
 	
-	* **Gauge** - Stores the last sample as the current value of itself.
+  * **Gauge** - Stores the last sample as the current value of itself.
 
-	  Example: `vus` - current number of active VUs.
+    Example: `vus` - current number of active VUs.
 	
-	* **Trend** - Exposes a histogram (min/max/avg/med/percentiles) of its samples.
+  * **Trend** - Exposes a histogram (min/max/avg/med/percentiles) of its samples.
 
-	  Example: `http_req_duration` - durations of completed HTTP requests.
+    Example: `http_req_duration` - durations of completed HTTP requests.
 	
-	* **Rate** - Tracks how many % of sample values are non-zero.
+  * **Rate** - Tracks how many % of sample values are non-zero.
 
-	  Example: `checks` - passed checks emit a 1, failed checks emit a 0.
+    Example: `checks` - passed checks emit a 1, failed checks emit a 0.
 
-  1. What do sample values represent?
+  **What do sample values represent?**
 
-    * **Default** - Sample values are simply opaque numbers.
-	* **Time** - Sample values are times in ms, output is displayed as a timestamp.
-	* **Data** - Sample values are a number of bytes, output is in B/KB/MB/GB/etc.
+  * **Default** - Sample values are simply opaque numbers.
+  * **Time** - Sample values are times in ms, output is displayed as a timestamp.
+  * **Data** - Sample values are a number of bytes, output is in B/KB/MB/GB/etc.
 
 * **Collectors**
   
