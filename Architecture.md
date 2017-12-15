@@ -89,8 +89,22 @@ The pieces of this puzzle are:
   * **Time** - Sample values are times in ms, output is displayed as a timestamp.
   * **Data** - Sample values are a number of bytes, output is in B/KB/MB/GB/etc.
 
+* **Sinks**
+
+  Sinks are k6' way of internally processing samples. They're instantiated for a certain metric the first time a sample tagged with it is received, and there's one type for each value type (Counter, Gauge, Trend, Rate).
+
+  They extract bits of data from their samples (defined by their type), and have two main uses: processing thresholds, and generating the end-of-test summary.
+
+  Do note that Sinks are not storage containers; if they don't need to retain some data, they shouldn't - the Counter only stores the total sum, the Gauge only the last value, etc.
+
+  They also are not concerned with tags at all; if "submetrics" must be created because the user requested a threshold on a subset of values (eg. `http_req_duration{url:http://example.com/}`), the Engine creates separate sinks for these virtual submetrics.
+
 * **Collectors**
   
   While k6 does some limited amount of processing internally, it can't implement the full range of functionality provided by a dedicated time series database, such as InfluxDB.
 
   Collectors exist to funnel data from k6 into these dedicated data stores.
+
+Samples flow from virtually every part of the codebase until they eventually make their way back to the Engine, which is responsible for routing samples to sinks and the collector, as well as running any thresholds the user may have defined.
+
+(Do not be afraid to add new metrics! When our entire job is to generate data, we can never generate too much.)
