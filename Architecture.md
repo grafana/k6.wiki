@@ -43,7 +43,8 @@ When put together, it forms a hierarchy as follows:
   * A **Collector** *(optional)*
   * An **Executor**, which wraps:
     * A **Runner**, which spawns:
-	  * Any number of **VU**s
+	  * Any number of **VU**s.
+    * Any **VUs** spawned by the **Runner**.
 * The **API Server** sits on the side, but has a reference to:
   * The **Engine**
 
