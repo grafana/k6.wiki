@@ -39,3 +39,12 @@ Making a new release is easy. Assuming you want to release a version `1.2.3`:
    $ docker push loadimpact/k6
    $ docker push loadimpact/k6:1.2.3
    ```
+
+0. We also distribute k6 through Homebrew for Mac users. We have a tap (third-party repo) hosted at https://github.com/loadimpact/homebrew-k6/. To make a new version of k6 available to Homebrew modify https://github.com/loadimpact/homebrew-k6/blob/master/k6.rb to point to the correct tag of the k6 repo.
+
+   After updating `k6.rb`, test installation through Homebrew using:
+
+   ```
+   brew tap loadimpact/k6
+   brew install k6
+   ```
