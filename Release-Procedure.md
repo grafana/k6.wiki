@@ -48,3 +48,5 @@ Making a new release is easy. Assuming you want to release a version `1.2.3`:
    brew tap loadimpact/k6
    brew install k6
    ```
+
+   For more information on how Homebrew taps work, see https://github.com/Homebrew/brew/blob/master/docs/Taps.md.
