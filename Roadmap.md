@@ -4,7 +4,7 @@ This is the roadmap that Load Impact k6 developers are focused on for 2018. Rele
 * v1.0.0
   * \>90% test coverage
   * Fix known bugs
-  * Benchmarking & performance understanding ([issue #540](https://github.com/loadimpact/k6/issues/540))
+  * ~~Benchmarking & performance understanding~~ ([issue #540](https://github.com/loadimpact/k6/issues/540))
   * Improve docs
     * Explain how tests are executed, the difference between a closed and open system model, and the relation between VUs, duration, iterations ([issue #551](https://github.com/loadimpact/k6/issues/551))
     * API docs for `k6/metrics` module ([issue #535](https://github.com/loadimpact/k6/issues/535))
