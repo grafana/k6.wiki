@@ -3,7 +3,7 @@ This is the roadmap that Load Impact k6 developers are focused on for 2018. Rele
 # 2018
 * v1.0.0
   * \>90% test coverage
-    * Use AppVeyor for Windows CI ([issue #542](https://github.com/loadimpact/k6/issues/542))
+    * ~~Use AppVeyor for Windows CI ([issue #542](https://github.com/loadimpact/k6/issues/542))~~
   * Fix known bugs
   * ~~Benchmarking & performance understanding~~ ([issue #540](https://github.com/loadimpact/k6/issues/540))
   * ~~Native packaging for Debian/Ubuntu, CentOS/RedHat and Windows~~ ([issue #15](https://github.com/loadimpact/k6/issues/15))
