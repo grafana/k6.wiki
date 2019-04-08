@@ -1,4 +1,40 @@
-This is the roadmap that Load Impact k6 developers are focused on for 2018. Release dates for any specific milestone in this roadmap will be decided as we get closer to completing the milestone. Priorities might change depending on several factors, not the least being feedback from the k6 community.
+This is the roadmap that Load Impact k6 developers are focused on. Release dates for any specific item in the roadmap will in general not be communicated before hand. Support and bug fixing is also part of the k6 team's responsibility and is being worked on in addition to the below listed features and thus has an effect on the amount of these items that will be delivered in 2019. The items are listed in priority (top-down), but priorities might change depending on several factors, not the least being [feedback from the k6 community](https://community.k6.io/).
+
+# 2019-beyond
+
+* Arrival-rate execution & multi-scenario support ([issue #550](https://github.com/loadimpact/k6/issues/550))
+* Node module loading spec support ([issue #475](https://github.com/loadimpact/k6/issues/550))
+* Add support for request compression ([issue #988](https://github.com/loadimpact/k6/issues/988))
+* Blacklisting of hostnames ([issue #972](https://github.com/loadimpact/k6/issues/972))
+* Request sequence number (for cloud/ingest to track dropped data)
+* Config/options refactoring ([issue #883](https://github.com/loadimpact/k6/issues/883))
+* Round-robin DNS ([issue #738](https://github.com/loadimpact/k6/issues/738))
+* Option to respect DNS TTL rather than cache forever ([issue #726](https://github.com/loadimpact/k6/issues/726))
+* Option to set default HTTP configuration globally ([issue #761](https://github.com/loadimpact/k6/issues/761))
+* gRPC protocol support ([issue #441](https://github.com/loadimpact/k6/issues/441), part 1 - to support RPC)
+* Shared data between VUs ([issue #532](https://github.com/loadimpact/k6/issues/532))
+* CSV parsing API
+* JSONPath API
+* XPath API
+* URL parsing API
+* PKI crypto API ([issue #900](https://github.com/loadimpact/k6/issues/900), $350 bounty)
+* AWS v4 Signature Authentication API
+* Per-VU init lifecycle function ([issue #785](https://github.com/loadimpact/k6/issues/785))
+* Support for specifying Load Impact cloud load zone per scheduler/scenario
+* Event loops / Asynchronicity ([issue #882](https://github.com/loadimpact/k6/issues/882))
+* gRPC protocol support ([issue #441](https://github.com/loadimpact/k6/issues/441), part 2 - to support streaming)
+* Update of WebSocket protocol support when we have event loop support
+* Buffer/ArrayBuffer object API (including updates to existing crypto APIs etc.)
+* Use HDR histograms for calculating percentiles in thresholds and summary stats ([issue #763](https://github.com/loadimpact/k6/issues/763))
+* Add an option to filter the output data ([issue #570](https://github.com/loadimpact/k6/issues/570))
+* Better handling of multipart/form-data requests ([issue #747](https://github.com/loadimpact/k6/issues/747))
+* GraphQL API
+* Multi-NIC support ([issue #476](https://github.com/loadimpact/k6/issues/476))
+* CPU / Memory / Network metrics for machine where k6 is run ([issue #888](https://github.com/loadimpact/k6/issues/888))
+* Database (SQL) testing support
+* Kafka testing support
+* AMQP testing support
+* Clustered execution ([issue #140](https://github.com/loadimpact/k6/issues/140))
 
 # 2018
 * v1.0.0
