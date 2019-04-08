@@ -16,7 +16,7 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 * CSV parsing API
 * JSONPath API
 * XPath API
-* URL parsing API
+* URL parsing API ([issue #991](https://github.com/loadimpact/k6/issues/991))
 * PKI crypto API ([issue #900](https://github.com/loadimpact/k6/issues/900), $350 bounty)
 * AWS v4 Signature Authentication API
 * Per-VU init lifecycle function ([issue #785](https://github.com/loadimpact/k6/issues/785))
