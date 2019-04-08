@@ -3,7 +3,7 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 # 2019-beyond
 
 * Arrival-rate execution & multi-scenario support ([issue #550](https://github.com/loadimpact/k6/issues/550))
-* Node module loading spec support ([issue #475](https://github.com/loadimpact/k6/issues/550))
+* Node module loading spec support ([issue #475](https://github.com/loadimpact/k6/issues/475))
 * Add support for request compression ([issue #988](https://github.com/loadimpact/k6/issues/988))
 * Blacklisting of hostnames ([issue #972](https://github.com/loadimpact/k6/issues/972))
 * Request sequence number (for cloud/ingest to track dropped data)
