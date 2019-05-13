@@ -4,7 +4,8 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 
 * Arrival-rate execution & multi-scenario support ([issue #550](https://github.com/loadimpact/k6/issues/550))
 * Node module loading spec support ([issue #475](https://github.com/loadimpact/k6/issues/475))
-* Add support for request compression ([issue #988](https://github.com/loadimpact/k6/issues/988))
+* ~~Add support for request compression~~ ([issue #988](https://github.com/loadimpact/k6/issues/988))
+* JSONPath API ([issue #992](https://github.com/loadimpact/k6/issues/992))
 * Blacklisting of hostnames ([issue #972](https://github.com/loadimpact/k6/issues/972))
 * Request sequence number (for cloud/ingest to track dropped data)
 * Config/options refactoring ([issue #883](https://github.com/loadimpact/k6/issues/883))
@@ -14,7 +15,6 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 * gRPC protocol support ([issue #441](https://github.com/loadimpact/k6/issues/441), part 1 - to support RPC)
 * Shared data between VUs ([issue #532](https://github.com/loadimpact/k6/issues/532))
 * CSV parsing API
-* JSONPath API ([issue #992](https://github.com/loadimpact/k6/issues/992))
 * XPath API
 * URL parsing API ([issue #991](https://github.com/loadimpact/k6/issues/991))
 * PKI crypto API ([issue #900](https://github.com/loadimpact/k6/issues/900), $350 bounty)
