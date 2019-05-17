@@ -14,7 +14,7 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 * Option to set default HTTP configuration globally ([issue #761](https://github.com/loadimpact/k6/issues/761))
 * gRPC protocol support ([issue #441](https://github.com/loadimpact/k6/issues/441), part 1 - to support RPC)
 * Shared data between VUs ([issue #532](https://github.com/loadimpact/k6/issues/532))
-* CSV parsing API
+* CSV parsing API ([issue #1021](https://github.com/loadimpact/k6/issues/1021))
 * XPath API
 * URL parsing API ([issue #991](https://github.com/loadimpact/k6/issues/991))
 * PKI crypto API ([issue #900](https://github.com/loadimpact/k6/issues/900), $350 bounty)
