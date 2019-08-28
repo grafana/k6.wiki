@@ -13,21 +13,21 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 * Option to respect DNS TTL rather than cache forever ([issue #726](https://github.com/loadimpact/k6/issues/726))
 * Option to set default HTTP configuration globally ([issue #761](https://github.com/loadimpact/k6/issues/761))
 * gRPC protocol support ([issue #441](https://github.com/loadimpact/k6/issues/441), part 1 - to support RPC)
+* Event loops / Asynchronicity ([issue #882](https://github.com/loadimpact/k6/issues/882))
 * Shared data between VUs ([issue #532](https://github.com/loadimpact/k6/issues/532))
 * CSV parsing API ([issue #1021](https://github.com/loadimpact/k6/issues/1021))
-* XPath API
 * URL parsing API ([issue #991](https://github.com/loadimpact/k6/issues/991))
 * PKI crypto API ([issue #900](https://github.com/loadimpact/k6/issues/900), $350 bounty)
 * AWS v4 Signature Authentication API
 * Per-VU init lifecycle function ([issue #785](https://github.com/loadimpact/k6/issues/785))
 * Support for specifying Load Impact cloud load zone per scheduler/scenario
-* Event loops / Asynchronicity ([issue #882](https://github.com/loadimpact/k6/issues/882))
 * gRPC protocol support ([issue #441](https://github.com/loadimpact/k6/issues/441), part 2 - to support streaming)
 * Update of WebSocket protocol support when we have event loop support
 * Buffer/ArrayBuffer object API (including updates to existing crypto APIs etc.) ([issue #1020](https://github.com/loadimpact/k6/issues/1020))
 * Use HDR histograms for calculating percentiles in thresholds and summary stats ([issue #763](https://github.com/loadimpact/k6/issues/763))
 * Add an option to filter the output data ([issue #570](https://github.com/loadimpact/k6/issues/570))
 * Better handling of multipart/form-data requests ([issue #747](https://github.com/loadimpact/k6/issues/747))
+* XPath API
 * GraphQL API
 * Multi-NIC support ([issue #476](https://github.com/loadimpact/k6/issues/476))
 * CPU / Memory / Network metrics for machine where k6 is run ([issue #888](https://github.com/loadimpact/k6/issues/888))
