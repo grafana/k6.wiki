@@ -12,6 +12,7 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 * Round-robin DNS ([issue #738](https://github.com/loadimpact/k6/issues/738))
 * Option to respect DNS TTL rather than cache forever ([issue #726](https://github.com/loadimpact/k6/issues/726))
 * Option to set default HTTP configuration globally ([issue #761](https://github.com/loadimpact/k6/issues/761))
+* Provide an API to exit a test ([issue #1001](https://github.com/loadimpact/k6/issues/1001))
 * gRPC protocol support ([issue #441](https://github.com/loadimpact/k6/issues/441), part 1 - to support RPC)
 * Event loops / Asynchronicity ([issue #882](https://github.com/loadimpact/k6/issues/882))
 * Shared data between VUs ([issue #532](https://github.com/loadimpact/k6/issues/532))
