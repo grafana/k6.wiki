@@ -15,7 +15,7 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 * Provide an API to exit a test ([issue #1001](https://github.com/loadimpact/k6/issues/1001))
 * ~~gRPC protocol support~~ ([issue #441](https://github.com/loadimpact/k6/issues/441), part 1 - to support RPC)
 * Event loops / Asynchronicity ([issue #882](https://github.com/loadimpact/k6/issues/882))
-* Shared data between VUs ([issue #532](https://github.com/loadimpact/k6/issues/532))
+* ~~Shared data between VUs~~ ([issue #532](https://github.com/loadimpact/k6/issues/532))
 * CSV parsing API ([issue #1021](https://github.com/loadimpact/k6/issues/1021))
 * URL parsing API ([issue #991](https://github.com/loadimpact/k6/issues/991))
 * PKI crypto API ([issue #900](https://github.com/loadimpact/k6/issues/900), $350 bounty)
@@ -30,7 +30,7 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 * Better handling of multipart/form-data requests ([issue #747](https://github.com/loadimpact/k6/issues/747))
 * XPath API
 * GraphQL API
-* Multi-NIC support ([issue #476](https://github.com/loadimpact/k6/issues/476))
+* ~~Multi-NIC support~~ ([issue #476](https://github.com/loadimpact/k6/issues/476))
 * CPU / Memory / Network metrics for machine where k6 is run ([issue #888](https://github.com/loadimpact/k6/issues/888))
 * Database (SQL) testing support
 * Kafka testing support
@@ -41,11 +41,11 @@ This is the roadmap that Load Impact k6 developers are focused on. Release dates
 * v1.0.0
   * \>90% test coverage
     * ~~Use AppVeyor for Windows CI ([issue #542](https://github.com/loadimpact/k6/issues/542))~~
-  * Fix known bugs
+  * ~~Fix known bugs~~
   * ~~Benchmarking & performance understanding~~ ([issue #540](https://github.com/loadimpact/k6/issues/540))
   * ~~Native packaging for Debian/Ubuntu, CentOS/RedHat and Windows~~ ([issue #15](https://github.com/loadimpact/k6/issues/15))
   * Improve docs
-    * Explain how tests are executed, the difference between a closed and open system model, and the relation between VUs, duration, iterations ([issue #551](https://github.com/loadimpact/k6/issues/551))
+    * ~~Explain how tests are executed, the difference between a closed and open system model, and the relation between VUs, duration, iterations~~ ([issue #551](https://github.com/loadimpact/k6/issues/551))
     * ~~API docs for `k6/metrics` module~~ ([issue #535](https://github.com/loadimpact/k6/issues/535))
     * ~~Improve options docs~~ ([issue #538](https://github.com/loadimpact/k6/issues/538))
     * ~~Document all environment variable options~~ ([issue #373](https://github.com/loadimpact/k6/issues/373))
