@@ -1,3 +1,8 @@
+# Out of date
+
+**As of k6 v0.27.0, this document is quite out of date and misleading. We will remove this warning when we update it, or replace it with a link to the new version.**
+<hr/>
+
 k6 is a massive codebase that can be quite intimidating to a newcomer. But fret not! This helpful guide should tell you everything you need to know to go from zero to hacking away at engine internals.
 
 Moving Parts
