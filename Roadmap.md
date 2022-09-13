@@ -4,7 +4,7 @@
 
 Instead, we now update the OSS roadmap at the end of the notes from each release cycle. 
 
-:point_right: [Head to the release notes](https://github.com/grafana/k6/tree/master/release-notes).
+:point_right: [Head to the release notes](https://github.com/grafana/k6/tree/master/release%20notes).
 
 ---
 
